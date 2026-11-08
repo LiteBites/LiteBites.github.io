@@ -469,6 +469,29 @@
       "sourcePath": "_articles/meta-muse-agent-trust.md"
     },
     {
+      "id": "article:mirage-structured-vision-local-inference",
+      "slug": "mirage-structured-vision-local-inference",
+      "type": "article",
+      "title": "Mirage Turns Images into Data, with a Privacy Catch",
+      "shortTitle": "Mirage's Structured Vision and Privacy Boundary",
+      "url": "/articles/mirage-structured-vision-local-inference/",
+      "summary": "Cactus Compute's compact Mirage model returns a reusable visual record, but the public browser demo attempts to transmit that record after local inference.",
+      "date": "2026-11-08",
+      "meta": "Cactus Compute / 4 min read",
+      "topics": [
+        "Computer Vision",
+        "Local AI",
+        "Vision-Language Models"
+      ],
+      "topicWeights": {
+        "Computer Vision": 3,
+        "Local AI": 3,
+        "Vision-Language Models": 3
+      },
+      "sourceHash": "ef817c87c09af67180634e82849b8745c0b1668017526a9bcb1f9e8c30a122e4",
+      "sourcePath": "_articles/mirage-structured-vision-local-inference.md"
+    },
+    {
       "id": "article:muse-wonder-models-for-agents",
       "slug": "muse-wonder-models-for-agents",
       "type": "article",
@@ -1713,6 +1736,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:apple-mac-desktops-local-ai|article:mirage-structured-vision-local-inference",
+      "source": "article:apple-mac-desktops-local-ai",
+      "target": "article:mirage-structured-vision-local-inference",
+      "relation": "shared-topic",
+      "label": "Local AI",
+      "topics": [
+        "Local AI"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:apple-mac-desktops-local-ai|article:raon-1-mini-hybrid-moe-evidence",
       "source": "article:apple-mac-desktops-local-ai",
       "target": "article:raon-1-mini-hybrid-moe-evidence",
@@ -2738,6 +2773,67 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:mirage-structured-vision-local-inference|paper:beta-kd-uncertainty-aware-distillation",
+      "source": "article:mirage-structured-vision-local-inference",
+      "target": "paper:beta-kd-uncertainty-aware-distillation",
+      "relation": "shared-topic",
+      "label": "Vision-Language Models",
+      "topics": [
+        "Vision-Language Models"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:mirage-structured-vision-local-inference|paper:chain-of-zoom",
+      "source": "article:mirage-structured-vision-local-inference",
+      "target": "paper:chain-of-zoom",
+      "relation": "shared-topic",
+      "label": "Vision-Language Models",
+      "topics": [
+        "Vision-Language Models"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:mirage-structured-vision-local-inference|paper:dora-weight-decomposed-low-rank-adaptation",
+      "source": "article:mirage-structured-vision-local-inference",
+      "target": "paper:dora-weight-decomposed-low-rank-adaptation",
+      "relation": "shared-topic",
+      "label": "Vision-Language Models",
+      "topics": [
+        "Vision-Language Models"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:mirage-structured-vision-local-inference|paper:v-lumen-visual-lookup-memory",
+      "source": "article:mirage-structured-vision-local-inference",
+      "target": "paper:v-lumen-visual-lookup-memory",
+      "relation": "shared-topic",
+      "label": "Computer Vision · Vision-Language Models",
+      "topics": [
+        "Computer Vision",
+        "Vision-Language Models"
+      ],
+      "weight": 5,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:mirage-structured-vision-local-inference|paper:vit-comer",
+      "source": "article:mirage-structured-vision-local-inference",
+      "target": "paper:vit-comer",
+      "relation": "shared-topic",
+      "label": "Computer Vision",
+      "topics": [
+        "Computer Vision"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:muse-wonder-models-for-agents|paper:dora-weight-decomposed-low-rank-adaptation",
       "source": "article:muse-wonder-models-for-agents",
       "target": "paper:dora-weight-decomposed-low-rank-adaptation",
@@ -3494,9 +3590,9 @@
     }
   ],
   "stats": {
-    "nodes": 65,
-    "edges": 147,
-    "articles": 38,
+    "nodes": 66,
+    "edges": 153,
+    "articles": 39,
     "papers": 24,
     "datasets": 3
   }
