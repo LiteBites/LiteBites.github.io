@@ -722,6 +722,29 @@
       "sourcePath": "_articles/ponytail-caveman-agent-efficiency.md"
     },
     {
+      "id": "article:qwen-code-1-preview",
+      "slug": "qwen-code-1-preview",
+      "type": "article",
+      "title": "Qwen Code 1.0 Preview Is an Agent, Not a New Model",
+      "shortTitle": "Qwen Code 1.0 Preview",
+      "url": "/articles/qwen-code-1-preview/",
+      "summary": "Qwen Code 1.0 Preview combines Qoder and Qwen Code agent capabilities in a standalone CLI, with provider choice and permission boundaries that deserve scrutiny.",
+      "date": "2026-11-15",
+      "meta": "Qwen Team / 3 min read",
+      "topics": [
+        "AI Coding Agents",
+        "Agent Safety",
+        "Developer Tools"
+      ],
+      "topicWeights": {
+        "AI Coding Agents": 3,
+        "Agent Safety": 3,
+        "Developer Tools": 3
+      },
+      "sourceHash": "b39d8e10d2cbc0108c28a2addb392918133b6e00d77c6412301e1c44205f10e1",
+      "sourcePath": "_articles/qwen-code-1-preview.md"
+    },
+    {
       "id": "article:qwen3-8-max",
       "slug": "qwen3-8-max",
       "type": "article",
@@ -1699,6 +1722,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:agent-desktop-refusal-boundary|article:qwen-code-1-preview",
+      "source": "article:agent-desktop-refusal-boundary",
+      "target": "article:qwen-code-1-preview",
+      "relation": "shared-topic",
+      "label": "Agent Safety",
+      "topics": [
+        "Agent Safety"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:agent-desktop-refusal-boundary|article:terminal-mac-guest-control-boundary",
       "source": "article:agent-desktop-refusal-boundary",
       "target": "article:terminal-mac-guest-control-boundary",
@@ -2047,18 +2082,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:gemini-4-argon|article:kiro-students-offer",
-      "source": "article:gemini-4-argon",
-      "target": "article:kiro-students-offer",
-      "relation": "shared-topic",
-      "label": "Developer Tools",
-      "topics": [
-        "Developer Tools"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:gemini-4-argon|article:markitdown-document-to-markdown-check",
       "source": "article:gemini-4-argon",
       "target": "article:markitdown-document-to-markdown-check",
@@ -2106,18 +2129,6 @@
         "Developer Tools"
       ],
       "weight": 6,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:gemini-4-argon|article:ponytail-caveman-agent-efficiency",
-      "source": "article:gemini-4-argon",
-      "target": "article:ponytail-caveman-agent-efficiency",
-      "relation": "shared-topic",
-      "label": "Developer Tools",
-      "topics": [
-        "Developer Tools"
-      ],
-      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -2647,6 +2658,19 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:kiro-students-offer|article:qwen-code-1-preview",
+      "source": "article:kiro-students-offer",
+      "target": "article:qwen-code-1-preview",
+      "relation": "shared-topic",
+      "label": "AI Coding Agents · Developer Tools",
+      "topics": [
+        "AI Coding Agents",
+        "Developer Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:lightonocr-3-grounded-document-parsing|article:mineru-papers-code-and-models",
       "source": "article:lightonocr-3-grounded-document-parsing",
       "target": "article:mineru-papers-code-and-models",
@@ -2973,6 +2997,32 @@
       "id": "article:orca-worktree-first-agent-ide|article:ponytail-caveman-agent-efficiency",
       "source": "article:orca-worktree-first-agent-ide",
       "target": "article:ponytail-caveman-agent-efficiency",
+      "relation": "shared-topic",
+      "label": "AI Coding Agents · Developer Tools",
+      "topics": [
+        "AI Coding Agents",
+        "Developer Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:orca-worktree-first-agent-ide|article:qwen-code-1-preview",
+      "source": "article:orca-worktree-first-agent-ide",
+      "target": "article:qwen-code-1-preview",
+      "relation": "shared-topic",
+      "label": "AI Coding Agents · Developer Tools",
+      "topics": [
+        "AI Coding Agents",
+        "Developer Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:ponytail-caveman-agent-efficiency|article:qwen-code-1-preview",
+      "source": "article:ponytail-caveman-agent-efficiency",
+      "target": "article:qwen-code-1-preview",
       "relation": "shared-topic",
       "label": "AI Coding Agents · Developer Tools",
       "topics": [
@@ -3590,9 +3640,9 @@
     }
   ],
   "stats": {
-    "nodes": 66,
-    "edges": 153,
-    "articles": 39,
+    "nodes": 67,
+    "edges": 155,
+    "articles": 40,
     "papers": 24,
     "datasets": 3
   }

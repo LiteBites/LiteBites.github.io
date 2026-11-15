@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Qwen Code 1.0 Preview: the agent, model provider and action boundaries</title>
+  <desc id="desc">The preview agent runs beside a local project. Requests use the model provider chosen by the user; local file and shell actions are subject to configurable permission rules rather than guaranteed OS isolation. A separate usage-statistics setting defaults to enabled in the tagged schema. This is a source-inspected diagram, not an observed network trace.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#486581" stroke-width="1.8"/></marker>
+    <marker id="remote-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c46a47" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="960" height="640" rx="24" fill="#f3f7fb"/>
+  <text x="38" y="50" fill="#142b45" font-family="system-ui, sans-serif" font-size="28" font-weight="750">The CLI is local. The decisions have other paths.</text>
+  <text x="40" y="77" fill="#4e6981" font-family="system-ui, sans-serif" font-size="16">Qwen Code 1.0 Preview is an agent harness, not a newly trained model.</text>
+
+  <rect x="38" y="120" width="382" height="190" rx="18" fill="#e5f3ed" stroke="#86baa3" stroke-width="2"/>
+  <text x="60" y="153" fill="#216553" font-family="system-ui, sans-serif" font-size="13" font-weight="700">IN YOUR PROJECT</text>
+  <text x="60" y="193" fill="#183f36" font-family="system-ui, sans-serif" font-size="23" font-weight="750">Qwen Code agent · qwen</text>
+  <text x="60" y="227" fill="#3c655a" font-family="system-ui, sans-serif" font-size="16">Read context, plan edits, use tools.</text>
+  <text x="60" y="256" fill="#3c655a" font-family="system-ui, sans-serif" font-size="16">You choose account, model and mode.</text>
+  <text x="60" y="289" fill="#527d6f" font-family="system-ui, sans-serif" font-size="13">Standalone preview packages; runtime untested here</text>
+
+  <path d="M424 207 H488" stroke="#c46a47" stroke-width="3" fill="none" marker-end="url(#remote-arrow)"/>
+  <rect x="500" y="120" width="422" height="190" rx="18" fill="#fff0e7" stroke="#ddaa82" stroke-width="2"/>
+  <text x="522" y="153" fill="#a85735" font-family="system-ui, sans-serif" font-size="13" font-weight="700">CHOSEN MODEL PROVIDER</text>
+  <text x="522" y="193" fill="#613825" font-family="system-ui, sans-serif" font-size="22" font-weight="750">Account or compatible endpoint</text>
+  <text x="522" y="227" fill="#845940" font-family="system-ui, sans-serif" font-size="16">Requests follow the configured provider.</text>
+  <text x="522" y="256" fill="#845940" font-family="system-ui, sans-serif" font-size="16">Terms, access and cost vary by choice.</text>
+  <text x="522" y="289" fill="#a17155" font-family="system-ui, sans-serif" font-size="13">Local terminal ≠ local-only model processing</text>
+
+  <path d="M227 316 V376" stroke="#486581" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M364 316 V347 H705 V376" stroke="#486581" stroke-width="2.8" stroke-dasharray="7 5" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="38" y="390" width="420" height="172" rx="18" fill="#ffffff" stroke="#bfcede" stroke-width="2"/>
+  <text x="60" y="423" fill="#315f81" font-family="system-ui, sans-serif" font-size="13" font-weight="700">LOCAL FILE / SHELL ACTIONS</text>
+  <text x="60" y="460" fill="#142b45" font-family="system-ui, sans-serif" font-size="21" font-weight="740">Configurable permission rules</text>
+  <text x="60" y="493" fill="#49657e" font-family="system-ui, sans-serif" font-size="16">Default mode differs from bypass mode.</text>
+  <text x="60" y="523" fill="#49657e" font-family="system-ui, sans-serif" font-size="16">Approval checks ≠ OS sandbox.</text>
+
+  <rect x="488" y="390" width="434" height="172" rx="18" fill="#ffffff" stroke="#bfcede" stroke-width="2"/>
+  <text x="510" y="423" fill="#315f81" font-family="system-ui, sans-serif" font-size="13" font-weight="700">SEPARATE USAGE-STATISTICS PATH</text>
+  <text x="510" y="460" fill="#142b45" font-family="system-ui, sans-serif" font-size="21" font-weight="740">Enabled in tagged defaults</text>
+  <text x="510" y="493" fill="#49657e" font-family="system-ui, sans-serif" font-size="16">An opt-out is implemented.</text>
+  <text x="510" y="523" fill="#49657e" font-family="system-ui, sans-serif" font-size="16">No live traffic was measured here.</text>
+
+  <text x="40" y="608" fill="#617d94" font-family="system-ui, sans-serif" font-size="14">LiteBites synthesis · Pinned 1.0 Preview source, not the separate 0.x branch</text>
+</svg>
