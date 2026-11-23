@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Sarvam-105B-1711: two different serving measurements</title>
+  <desc id="desc">The approximately 65 GB NVFP4 main weights are paired with a separate DSpark drafter and a specified serving stack. Sarvam reports 99 decode tokens per second for one user with a 10K prompt on one 96 GB RTX PRO 6000 Blackwell; a separate B200 test reports 6,067 aggregate decode tokens per second at 64 concurrent requests. These conditions are not directly comparable.</desc>
+  <rect width="960" height="560" fill="#101712"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="42" y="58" fill="#b6e848" font-size="17" letter-spacing="2">LITEBITES SYNTHESIS · SARVAM-105B-1711</text>
+    <text x="42" y="104" fill="#f4f7ef" font-size="32" font-weight="700">One checkpoint, two speed claims</text>
+    <text x="42" y="135" fill="#bfc9bc" font-size="18">The hardware and workload change the meaning of “tokens per second.”</text>
+    <rect x="42" y="161" width="876" height="86" rx="9" fill="#202d22" stroke="#5b755d"/>
+    <text x="63" y="195" fill="#b6e848" font-size="15" letter-spacing="1.2">DEPLOYMENT ARTIFACT</text>
+    <text x="63" y="225" fill="#f4f7ef" font-size="23" font-weight="700">NVFP4 main weights: about 65 GB</text>
+    <text x="553" y="198" fill="#dbe2d7" font-size="16">Mixed precision · separate DSpark drafter</text>
+    <text x="553" y="225" fill="#dbe2d7" font-size="16">vLLM + FP8 key–value cache in reported tests</text>
+    <path d="M261 247 V275 M699 247 V275" stroke="#b6e848" stroke-width="3"/>
+    <path d="M256 268 L261 277 L266 268 M694 268 L699 277 L704 268" fill="none" stroke="#b6e848" stroke-width="3"/>
+    <rect x="42" y="280" width="426" height="196" rx="9" fill="#1a2320" stroke="#658374"/>
+    <rect x="492" y="280" width="426" height="196" rx="9" fill="#1a2320" stroke="#658374"/>
+    <text x="63" y="312" fill="#b6e848" font-size="15" letter-spacing="1.2">WORKSTATION · SINGLE USER</text>
+    <text x="63" y="348" fill="#f4f7ef" font-size="22" font-weight="700">RTX PRO 6000 Blackwell</text>
+    <text x="63" y="374" fill="#bbc8ba" font-size="16">One 96 GB card · 10K-token prompt</text>
+    <text x="63" y="432" fill="#f4f7ef" font-size="37" font-weight="700">99 <tspan font-size="19" font-weight="400">tok/s per user</tspan></text>
+    <text x="513" y="312" fill="#b6e848" font-size="15" letter-spacing="1.2">SERVER · MANY USERS</text>
+    <text x="513" y="348" fill="#f4f7ef" font-size="22" font-weight="700">B200</text>
+    <text x="513" y="374" fill="#bbc8ba" font-size="16">One GPU · 64 concurrent requests</text>
+    <text x="513" y="432" fill="#f4f7ef" font-size="37" font-weight="700">6,067 <tspan font-size="19" font-weight="400">tok/s aggregate</tspan></text>
+    <text x="42" y="516" fill="#bfc9bc" font-size="17">Sarvam-reported tests; different GPUs and concurrency. Neither is our measurement.</text>
+    <text x="42" y="540" fill="#93aa93" font-size="13">Source: Sarvam AI, “Introducing Sarvam-105B-1711,” November 22, 2026.</text>
+  </g>
+</svg>

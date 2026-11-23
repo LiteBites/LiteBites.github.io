@@ -551,6 +551,23 @@
       ]
     },
     {
+      "id": "article:sarvam-105b-1711",
+      "slug": "sarvam-105b-1711",
+      "type": "article",
+      "title": "Sarvam-105B-1711: A Smaller Deployment Footprint, Not a Simple Leaderboard Win",
+      "shortTitle": "Sarvam-105B-1711",
+      "url": "/articles/sarvam-105b-1711/",
+      "summary": "Sarvam's new 105B MoE checkpoint offers open BF16 and Blackwell-oriented NVFP4 weights; its impressive price-performance claim needs the serving and evaluation setup attached.",
+      "date": "2026-11-24",
+      "meta": "Sarvam AI / 4 min read",
+      "topics": [
+        "AI Models",
+        "Benchmark",
+        "Efficient Inference",
+        "Mixture of Experts"
+      ]
+    },
+    {
       "id": "article:slides-grab",
       "slug": "slides-grab",
       "type": "article",
@@ -1474,6 +1491,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:claude-opus-5-5|article:sarvam-105b-1711",
+      "source": "article:claude-opus-5-5",
+      "target": "article:sarvam-105b-1711",
+      "relation": "shared-topic",
+      "label": "AI Models",
+      "topics": [
+        "AI Models"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:claude-opus-5-5|article:slides-grab",
       "source": "article:claude-opus-5-5",
       "target": "article:slides-grab",
@@ -1596,6 +1625,18 @@
         "Developer Tools"
       ],
       "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:gemini-4-argon|article:sarvam-105b-1711",
+      "source": "article:gemini-4-argon",
+      "target": "article:sarvam-105b-1711",
+      "relation": "shared-topic",
+      "label": "AI Models",
+      "topics": [
+        "AI Models"
+      ],
+      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -2600,6 +2641,30 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:sarvam-105b-1711|paper:moeclip",
+      "source": "article:sarvam-105b-1711",
+      "target": "paper:moeclip",
+      "relation": "shared-topic",
+      "label": "Mixture of Experts",
+      "topics": [
+        "Mixture of Experts"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:sarvam-105b-1711|paper:slm-agents",
+      "source": "article:sarvam-105b-1711",
+      "target": "paper:slm-agents",
+      "relation": "shared-topic",
+      "label": "Efficient Inference",
+      "topics": [
+        "Efficient Inference"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:slides-grab|paper:prime-agent",
       "source": "article:slides-grab",
       "target": "paper:prime-agent",
@@ -3066,18 +3131,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "paper:mmr-ad|paper:moeclip",
-      "source": "paper:mmr-ad",
-      "target": "paper:moeclip",
-      "relation": "shared-topic",
-      "label": "Anomaly Detection",
-      "topics": [
-        "Anomaly Detection"
-      ],
-      "weight": 1,
-      "provenance": "metadata"
-    },
-    {
       "id": "paper:mmr-ad|paper:thinksound",
       "source": "paper:mmr-ad",
       "target": "paper:thinksound",
@@ -3107,9 +3160,9 @@
     }
   ],
   "stats": {
-    "nodes": 67,
-    "edges": 155,
-    "articles": 40,
+    "nodes": 68,
+    "edges": 158,
+    "articles": 41,
     "papers": 24,
     "datasets": 3
   }
