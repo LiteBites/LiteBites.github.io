@@ -944,6 +944,24 @@
       ]
     },
     {
+      "id": "paper:ocria-nano-1",
+      "slug": "ocria-nano-1",
+      "type": "paper",
+      "title": "OCRia-nano-1: Fast, Accurate CPU Parsing with 8.1M Parameters",
+      "shortTitle": "OCRia-nano-1",
+      "url": "/posts/ocria-nano-1/",
+      "summary": "OCRia-nano-1 pairs selective CPU OCR with a small joint table-and-layout model; the paper's ablations show why recovering structure matters more than simply enlarging its OCR stack.",
+      "date": "2026-12-03",
+      "meta": "arXiv technical report / 7 min read",
+      "topics": [
+        "Document Parsing",
+        "Efficient AI",
+        "Efficient Inference",
+        "Layout Analysis",
+        "Optical Character Recognition"
+      ]
+    },
+    {
       "id": "paper:prime-agent",
       "slug": "prime-agent",
       "type": "paper",
@@ -1628,18 +1646,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:gemini-4-argon|article:sarvam-105b-1711",
-      "source": "article:gemini-4-argon",
-      "target": "article:sarvam-105b-1711",
-      "relation": "shared-topic",
-      "label": "AI Models",
-      "topics": [
-        "AI Models"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:gemini-4-argon|article:slides-grab",
       "source": "article:gemini-4-argon",
       "target": "article:slides-grab",
@@ -1750,18 +1756,6 @@
         "Developer Tools"
       ],
       "weight": 6,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:gpt-6-1-sol-vs-astra|article:markitdown-document-to-markdown-check",
-      "source": "article:gpt-6-1-sol-vs-astra",
-      "target": "article:markitdown-document-to-markdown-check",
-      "relation": "shared-topic",
-      "label": "Developer Tools",
-      "topics": [
-        "Developer Tools"
-      ],
-      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -2065,18 +2059,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:hancom-nomadian-ai-workforce|article:nemotron-3-5-retriever-evidence-pipeline",
-      "source": "article:hancom-nomadian-ai-workforce",
-      "target": "article:nemotron-3-5-retriever-evidence-pipeline",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:hancom-nomadian-ai-workforce|article:openai-dots-delegated-work",
       "source": "article:hancom-nomadian-ai-workforce",
       "target": "article:openai-dots-delegated-work",
@@ -2206,18 +2188,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:lightonocr-3-grounded-document-parsing|paper:beta-kd-uncertainty-aware-distillation",
-      "source": "article:lightonocr-3-grounded-document-parsing",
-      "target": "paper:beta-kd-uncertainty-aware-distillation",
-      "relation": "shared-topic",
-      "label": "Vision-Language Models",
-      "topics": [
-        "Vision-Language Models"
-      ],
-      "weight": 4,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:lightonocr-3-grounded-document-parsing|paper:chain-of-zoom",
       "source": "article:lightonocr-3-grounded-document-parsing",
       "target": "paper:chain-of-zoom",
@@ -2243,9 +2213,34 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:lightonocr-3-grounded-document-parsing|paper:ocria-nano-1",
+      "source": "article:lightonocr-3-grounded-document-parsing",
+      "target": "paper:ocria-nano-1",
+      "relation": "shared-topic",
+      "label": "Document Parsing · Optical Character Recognition",
+      "topics": [
+        "Document Parsing",
+        "Optical Character Recognition"
+      ],
+      "weight": 7,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:markitdown-document-to-markdown-check|paper:novalad-document-extraction",
       "source": "article:markitdown-document-to-markdown-check",
       "target": "paper:novalad-document-extraction",
+      "relation": "shared-topic",
+      "label": "Document Parsing",
+      "topics": [
+        "Document Parsing"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:markitdown-document-to-markdown-check|paper:ocria-nano-1",
+      "source": "article:markitdown-document-to-markdown-check",
+      "target": "paper:ocria-nano-1",
       "relation": "shared-topic",
       "label": "Document Parsing",
       "topics": [
@@ -2280,21 +2275,22 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:mineru-papers-code-and-models|paper:beta-kd-uncertainty-aware-distillation",
-      "source": "article:mineru-papers-code-and-models",
-      "target": "paper:beta-kd-uncertainty-aware-distillation",
-      "relation": "shared-topic",
-      "label": "Vision-Language Models",
-      "topics": [
-        "Vision-Language Models"
-      ],
-      "weight": 4,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:mineru-papers-code-and-models|paper:novalad-document-extraction",
       "source": "article:mineru-papers-code-and-models",
       "target": "paper:novalad-document-extraction",
+      "relation": "shared-topic",
+      "label": "Document Parsing · Optical Character Recognition",
+      "topics": [
+        "Document Parsing",
+        "Optical Character Recognition"
+      ],
+      "weight": 7,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:mineru-papers-code-and-models|paper:ocria-nano-1",
+      "source": "article:mineru-papers-code-and-models",
+      "target": "paper:ocria-nano-1",
       "relation": "shared-topic",
       "label": "Document Parsing · Optical Character Recognition",
       "topics": [
@@ -2405,6 +2401,18 @@
       "id": "article:nemotron-3-5-retriever-evidence-pipeline|paper:novalad-document-extraction",
       "source": "article:nemotron-3-5-retriever-evidence-pipeline",
       "target": "paper:novalad-document-extraction",
+      "relation": "shared-topic",
+      "label": "Document Parsing",
+      "topics": [
+        "Document Parsing"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:nemotron-3-5-retriever-evidence-pipeline|paper:ocria-nano-1",
+      "source": "article:nemotron-3-5-retriever-evidence-pipeline",
+      "target": "paper:ocria-nano-1",
       "relation": "shared-topic",
       "label": "Document Parsing",
       "topics": [
@@ -2653,6 +2661,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:sarvam-105b-1711|paper:ocria-nano-1",
+      "source": "article:sarvam-105b-1711",
+      "target": "paper:ocria-nano-1",
+      "relation": "shared-topic",
+      "label": "Efficient Inference",
+      "topics": [
+        "Efficient Inference"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:sarvam-105b-1711|paper:slm-agents",
       "source": "article:sarvam-105b-1711",
       "target": "paper:slm-agents",
@@ -2702,15 +2722,17 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:unlimited-ocr-2-long-document-memory|paper:slm-agents",
+      "id": "article:unlimited-ocr-2-long-document-memory|paper:ocria-nano-1",
       "source": "article:unlimited-ocr-2-long-document-memory",
-      "target": "paper:slm-agents",
+      "target": "paper:ocria-nano-1",
       "relation": "shared-topic",
-      "label": "Efficient Inference",
+      "label": "Document Parsing · Efficient Inference · Optical Character Recognition",
       "topics": [
-        "Efficient Inference"
+        "Document Parsing",
+        "Efficient Inference",
+        "Optical Character Recognition"
       ],
-      "weight": 4,
+      "weight": 10,
       "provenance": "metadata"
     },
     {
@@ -3145,6 +3167,20 @@
       "provenance": "metadata"
     },
     {
+      "id": "paper:novalad-document-extraction|paper:ocria-nano-1",
+      "source": "paper:novalad-document-extraction",
+      "target": "paper:ocria-nano-1",
+      "relation": "shared-topic",
+      "label": "Document Parsing · Layout Analysis · Optical Character Recognition",
+      "topics": [
+        "Document Parsing",
+        "Layout Analysis",
+        "Optical Character Recognition"
+      ],
+      "weight": 9,
+      "provenance": "metadata"
+    },
+    {
       "id": "paper:pagedattention|paper:v-lumen-visual-lookup-memory",
       "source": "paper:pagedattention",
       "target": "paper:v-lumen-visual-lookup-memory",
@@ -3160,10 +3196,10 @@
     }
   ],
   "stats": {
-    "nodes": 68,
-    "edges": 158,
+    "nodes": 69,
+    "edges": 159,
     "articles": 41,
-    "papers": 24,
+    "papers": 25,
     "datasets": 3
   }
 }

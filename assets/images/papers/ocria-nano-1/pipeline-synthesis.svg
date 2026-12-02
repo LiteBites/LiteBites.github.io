@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610" role="img" aria-labelledby="title desc">
+  <title id="title">OCRia-nano-1: native text, selective OCR, then learned structure</title>
+  <desc id="desc">LiteBites synthesis. A PDF goes through PDFium text and geometry extraction. Pages or regions with missing text use line detection, a script router and four CTC recognizers. Merged text units plus grid and visual features enter LayoutNet, which predicts table relationships and layout blocks before LiteParse assembles Markdown or JSON.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9" fill="#23342b"/></marker>
+  </defs>
+  <rect width="1080" height="610" fill="#faf9f4"/>
+  <text x="50" y="55" fill="#18251e" font-family="Arial,sans-serif" font-size="27" font-weight="700">FROM PDF TEXT TO DOCUMENT STRUCTURE</text>
+  <text x="50" y="83" fill="#536058" font-family="Arial,sans-serif" font-size="15">OCRia-nano-1 in LiteParse · original LiteBites synthesis, not a runtime trace</text>
+  <rect x="46" y="116" width="259" height="114" rx="10" fill="#e9eee6" stroke="#536d59" stroke-width="2"/>
+  <text x="68" y="153" fill="#18251e" font-family="Arial,sans-serif" font-size="19" font-weight="700">1 · PDFium + LiteParse</text>
+  <text x="68" y="184" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Native text and positions</text>
+  <text x="68" y="208" fill="#23342b" font-family="Arial,sans-serif" font-size="16">when the PDF supplies them</text>
+  <rect x="46" y="269" width="259" height="190" rx="10" fill="#e2eee7" stroke="#536d59" stroke-width="2"/>
+  <text x="68" y="305" fill="#18251e" font-family="Arial,sans-serif" font-size="19" font-weight="700">2 · OCR where needed</text>
+  <text x="68" y="335" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Line detector (DBNet family)</text>
+  <text x="68" y="364" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Script / rotation router</text>
+  <text x="68" y="393" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Four convolutional CTC readers</text>
+  <text x="68" y="429" fill="#486250" font-family="Arial,sans-serif" font-size="15" font-weight="700">OCR stack ≈ 3.86M parameters</text>
+  <path d="M175 231 V264" fill="none" stroke="#23342b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="383" y="179" width="270" height="220" rx="10" fill="#f2eddf" stroke="#847357" stroke-width="2"/>
+  <text x="405" y="218" fill="#18251e" font-family="Arial,sans-serif" font-size="19" font-weight="700">3 · Merge into text units</text>
+  <text x="405" y="251" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Native + recognized text</text>
+  <text x="405" y="281" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Geometry, text shape, style</text>
+  <text x="405" y="311" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Eight grid-projection cues</text>
+  <text x="405" y="341" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Page-image features</text>
+  <path d="M307 185 H378" fill="none" stroke="#23342b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M307 363 H378" fill="none" stroke="#23342b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="735" y="147" width="296" height="258" rx="10" fill="#dbece0" stroke="#42624a" stroke-width="2"/>
+  <text x="757" y="187" fill="#18251e" font-family="Arial,sans-serif" font-size="19" font-weight="700">4 · LayoutNet (≈ 4.27M)</text>
+  <text x="757" y="222" fill="#23342b" font-family="Arial,sans-serif" font-size="16">6-layer, width-256 transformer</text>
+  <text x="757" y="252" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Small grayscale CNN branch</text>
+  <path d="M757 271 H1007" stroke="#739179" stroke-width="1"/>
+  <text x="757" y="301" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Unit → table / header</text>
+  <text x="757" y="330" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Pairs → row / column / cell</text>
+  <text x="757" y="359" fill="#23342b" font-family="Arial,sans-serif" font-size="16">Classes → 13 layout types</text>
+  <path d="M656 289 H730" fill="none" stroke="#23342b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M883 408 V460" fill="none" stroke="#23342b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="735" y="464" width="296" height="65" rx="10" fill="#e9eee6" stroke="#536d59" stroke-width="2"/>
+  <text x="755" y="505" fill="#18251e" font-family="Arial,sans-serif" font-size="17" font-weight="700">LiteParse → Markdown / JSON</text>
+  <text x="49" y="546" fill="#354a3a" font-family="Arial,sans-serif" font-size="15">Small learned components total 8.1M parameters; PDF parsing and output assembly are code, not counted in the weights.</text>
+  <text x="49" y="577" fill="#536058" font-family="Arial,sans-serif" font-size="13">Source: Markewich &amp; Suo, OCRia-nano-1, arXiv:2611.38018v1, §2 and Table 1. Composed independently by LiteBites.</text>
+</svg>
