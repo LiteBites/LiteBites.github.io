@@ -770,6 +770,33 @@
       "sourcePath": "_articles/qwen3-8-max.md"
     },
     {
+      "id": "article:qwen4-35b-a3b",
+      "slug": "qwen4-35b-a3b",
+      "type": "article",
+      "title": "Qwen4-35B-A3B Opens a Smaller Door into the Qwen4 Family",
+      "shortTitle": "Qwen4-35B-A3B and the Qwen4 Family",
+      "url": "/articles/qwen4-35b-a3b/",
+      "summary": "Qwen4-35B-A3B brings the Qwen4 hybrid architecture to downloadable weights, but its active-parameter name hides a much larger checkpoint, and its family mixes hosted and open releases.",
+      "date": "2026-12-07",
+      "meta": "Hugging Face and the Qwen Team / 4 min read",
+      "topics": [
+        "AI Models",
+        "Efficient Inference",
+        "Mixture of Experts",
+        "Multimodal AI",
+        "Open Models"
+      ],
+      "topicWeights": {
+        "AI Models": 3,
+        "Efficient Inference": 3,
+        "Mixture of Experts": 3,
+        "Multimodal AI": 3,
+        "Open Models": 3
+      },
+      "sourceHash": "f94c02e3c8f6954e0d294a2253b2da4a7f3e89638e34d2a89f8a82e6bfd4a06f",
+      "sourcePath": "_articles/qwen4-35b-a3b.md"
+    },
+    {
       "id": "article:raon-1-mini-hybrid-moe-evidence",
       "slug": "raon-1-mini-hybrid-moe-evidence",
       "type": "article",
@@ -2059,18 +2086,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:claude-opus-5-5|article:sarvam-105b-1711",
-      "source": "article:claude-opus-5-5",
-      "target": "article:sarvam-105b-1711",
-      "relation": "shared-topic",
-      "label": "AI Models",
-      "topics": [
-        "AI Models"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:claude-opus-5-5|article:slides-grab",
       "source": "article:claude-opus-5-5",
       "target": "article:slides-grab",
@@ -2242,6 +2257,20 @@
         "Open Models"
       ],
       "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:glm-5-3-flash|article:qwen4-35b-a3b",
+      "source": "article:glm-5-3-flash",
+      "target": "article:qwen4-35b-a3b",
+      "relation": "shared-topic",
+      "label": "Mixture of Experts · Multimodal AI · Open Models",
+      "topics": [
+        "Mixture of Experts",
+        "Multimodal AI",
+        "Open Models"
+      ],
+      "weight": 9,
       "provenance": "metadata"
     },
     {
@@ -3035,6 +3064,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:nvidia-hugging-face-acquisition|article:qwen4-35b-a3b",
+      "source": "article:nvidia-hugging-face-acquisition",
+      "target": "article:qwen4-35b-a3b",
+      "relation": "shared-topic",
+      "label": "Open Models",
+      "topics": [
+        "Open Models"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:nvidia-hugging-face-acquisition|article:raon-1-mini-hybrid-moe-evidence",
       "source": "article:nvidia-hugging-face-acquisition",
       "target": "article:raon-1-mini-hybrid-moe-evidence",
@@ -3094,6 +3135,19 @@
       "topics": [
         "AI Coding Agents",
         "Developer Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:qwen3-8-max|article:qwen4-35b-a3b",
+      "source": "article:qwen3-8-max",
+      "target": "article:qwen4-35b-a3b",
+      "relation": "shared-topic",
+      "label": "Multimodal AI · Open Models",
+      "topics": [
+        "Multimodal AI",
+        "Open Models"
       ],
       "weight": 6,
       "provenance": "metadata"
@@ -3160,6 +3214,44 @@
         "Language Models"
       ],
       "weight": 5,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:qwen4-35b-a3b|article:sarvam-105b-1711",
+      "source": "article:qwen4-35b-a3b",
+      "target": "article:sarvam-105b-1711",
+      "relation": "shared-topic",
+      "label": "AI Models · Efficient Inference · Mixture of Experts",
+      "topics": [
+        "AI Models",
+        "Efficient Inference",
+        "Mixture of Experts"
+      ],
+      "weight": 9,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:qwen4-35b-a3b|paper:moeclip",
+      "source": "article:qwen4-35b-a3b",
+      "target": "paper:moeclip",
+      "relation": "shared-topic",
+      "label": "Mixture of Experts",
+      "topics": [
+        "Mixture of Experts"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:qwen4-35b-a3b|paper:slm-agents",
+      "source": "article:qwen4-35b-a3b",
+      "target": "paper:slm-agents",
+      "relation": "shared-topic",
+      "label": "Efficient Inference",
+      "topics": [
+        "Efficient Inference"
+      ],
+      "weight": 4,
       "provenance": "metadata"
     },
     {
@@ -3746,9 +3838,9 @@
     }
   ],
   "stats": {
-    "nodes": 69,
-    "edges": 159,
-    "articles": 41,
+    "nodes": 70,
+    "edges": 164,
+    "articles": 42,
     "papers": 25,
     "datasets": 3
   }

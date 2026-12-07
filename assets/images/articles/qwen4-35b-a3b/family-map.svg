@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="460" viewBox="0 0 1080 460" role="img" aria-labelledby="title description">
+  <title id="title">Three distinct stops in the Qwen4 architecture story</title>
+  <desc id="description">Qwen3.8-Flash-Next previewed the architecture with downloadable weights on August 26. Qwen4-Max launched as a hosted flagship on November 16 without released weights. Qwen4-35B-A3B arrived as an Apache-2.0 open-weight model on December 3. Access and licenses differ.</desc>
+  <rect width="1080" height="460" fill="#f5f4ed"/>
+  <path d="M0 69H1080M0 416H1080" stroke="#232821" stroke-width="1"/>
+  <text x="28" y="30" fill="#222720" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">LITEBITES / MODEL LINEAGE</text>
+  <text x="28" y="55" fill="#555b50" font-family="Arial,sans-serif" font-size="13">Same architectural direction; different models, access and licenses</text>
+  <g fill="none" stroke="#222720" stroke-width="1.4">
+    <rect x="28" y="96" width="318" height="290"/>
+    <rect x="381" y="96" width="318" height="290"/>
+    <rect x="734" y="96" width="318" height="290"/>
+    <path d="M346 240h26m-8-8 8 8-8 8M699 240h26m-8-8 8 8-8 8"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <text x="48" y="125" fill="#566052" font-size="13" font-weight="700" letter-spacing="1.4">01 / AUG 26, 2026</text>
+    <text x="401" y="125" fill="#566052" font-size="13" font-weight="700" letter-spacing="1.4">02 / NOV 16, 2026</text>
+    <text x="754" y="125" fill="#566052" font-size="13" font-weight="700" letter-spacing="1.4">03 / DEC 3, 2026</text>
+    <text x="48" y="165" fill="#222720" font-size="23" font-weight="700">Qwen3.8-</text>
+    <text x="48" y="192" fill="#222720" font-size="23" font-weight="700">Flash-Next</text>
+    <text x="401" y="165" fill="#222720" font-size="23" font-weight="700">Qwen4-Max</text>
+    <text x="754" y="165" fill="#222720" font-size="23" font-weight="700">Qwen4-35B-</text>
+    <text x="754" y="192" fill="#222720" font-size="23" font-weight="700">A3B</text>
+    <path d="M48 211h278M401 211h278M754 211h278" stroke="#a5ada2" stroke-width="1"/>
+    <text x="48" y="239" fill="#222720" font-size="17">Architecture preview</text>
+    <text x="401" y="239" fill="#222720" font-size="17">Hosted flagship</text>
+    <text x="754" y="239" fill="#222720" font-size="17">Downloadable Qwen4</text>
+    <text x="48" y="276" fill="#525950" font-size="15">Open weights; Qwen3.8 name</text>
+    <text x="401" y="276" fill="#525950" font-size="15">Cloud and Qwen products</text>
+    <text x="754" y="276" fill="#525950" font-size="15">BF16 + FP8 weights; API too</text>
+    <text x="48" y="300" fill="#525950" font-size="15">Qwen Community 1.0 license</text>
+    <text x="401" y="300" fill="#525950" font-size="15">No Max weights released</text>
+    <text x="754" y="300" fill="#525950" font-size="15">Apache 2.0 license</text>
+    <rect x="48" y="329" width="140" height="35" fill="#222720"/>
+    <rect x="401" y="329" width="140" height="35" fill="#222720"/>
+    <rect x="754" y="329" width="140" height="35" fill="#92e36b"/>
+    <text x="63" y="353" fill="#f5f4ed" font-size="13" font-weight="700" letter-spacing="1">PREVIEW</text>
+    <text x="416" y="353" fill="#f5f4ed" font-size="13" font-weight="700" letter-spacing="1">HOSTED</text>
+    <text x="769" y="353" fill="#1c2619" font-size="13" font-weight="700" letter-spacing="1">OPEN WEIGHTS</text>
+    <text x="28" y="440" fill="#555b50" font-size="13">Diagram: LiteBites synthesis of Qwen release materials and official model cards. Not a performance comparison.</text>
+  </g>
+</svg>
