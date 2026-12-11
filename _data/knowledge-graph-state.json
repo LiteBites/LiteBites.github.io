@@ -1587,6 +1587,31 @@
       "sourcePath": "_posts/2026-05-22-ditto-video-editing.md"
     },
     {
+      "id": "paper:schema-mem",
+      "slug": "schema-mem",
+      "type": "paper",
+      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+      "shortTitle": "Schema-Mem",
+      "url": "/posts/schema-mem/",
+      "summary": "Schema-Mem turns conversation turns into linked, revisable fact units and retrieves them alongside the original dialogue; its reported answer gains come with costlier memory construction and imperfect extraction.",
+      "date": "2026-12-11",
+      "meta": "arXiv preprint, v1 / 6 min read",
+      "topics": [
+        "Efficient AI",
+        "Information Retrieval",
+        "Memory Management",
+        "Open-Domain Question Answering"
+      ],
+      "topicWeights": {
+        "Efficient AI": 1,
+        "Information Retrieval": 3,
+        "Memory Management": 3,
+        "Open-Domain Question Answering": 3
+      },
+      "sourceHash": "7a6a5d89b6e6ce23a30f15e97e36f2a316bf0c3f85588ddb4902f8f24f5e366c",
+      "sourcePath": "_posts/2026-12-11-schema-mem.md"
+    },
+    {
       "id": "paper:seal-generalization",
       "slug": "seal-generalization",
       "type": "paper",
@@ -3715,6 +3740,19 @@
       "provenance": "metadata"
     },
     {
+      "id": "paper:colbert|paper:schema-mem",
+      "source": "paper:colbert",
+      "target": "paper:schema-mem",
+      "relation": "shared-topic",
+      "label": "Efficient AI · Information Retrieval",
+      "topics": [
+        "Efficient AI",
+        "Information Retrieval"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
       "id": "paper:colbert|paper:splade-v2",
       "source": "paper:colbert",
       "target": "paper:splade-v2",
@@ -3922,6 +3960,19 @@
       "provenance": "metadata"
     },
     {
+      "id": "paper:pagedattention|paper:schema-mem",
+      "source": "paper:pagedattention",
+      "target": "paper:schema-mem",
+      "relation": "shared-topic",
+      "label": "Efficient AI · Memory Management",
+      "topics": [
+        "Efficient AI",
+        "Memory Management"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
       "id": "paper:pagedattention|paper:v-lumen-visual-lookup-memory",
       "source": "paper:pagedattention",
       "target": "paper:v-lumen-visual-lookup-memory",
@@ -3934,13 +3985,50 @@
       ],
       "weight": 5,
       "provenance": "metadata"
+    },
+    {
+      "id": "paper:retrieval-augmented-generation|paper:schema-mem",
+      "source": "paper:retrieval-augmented-generation",
+      "target": "paper:schema-mem",
+      "relation": "shared-topic",
+      "label": "Open-Domain Question Answering",
+      "topics": [
+        "Open-Domain Question Answering"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "paper:schema-mem|paper:splade-v2",
+      "source": "paper:schema-mem",
+      "target": "paper:splade-v2",
+      "relation": "shared-topic",
+      "label": "Information Retrieval",
+      "topics": [
+        "Information Retrieval"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "paper:schema-mem|paper:v-lumen-visual-lookup-memory",
+      "source": "paper:schema-mem",
+      "target": "paper:v-lumen-visual-lookup-memory",
+      "relation": "shared-topic",
+      "label": "Efficient AI · Memory Management",
+      "topics": [
+        "Efficient AI",
+        "Memory Management"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
     }
   ],
   "stats": {
-    "nodes": 72,
-    "edges": 168,
+    "nodes": 73,
+    "edges": 173,
     "articles": 44,
-    "papers": 25,
+    "papers": 26,
     "datasets": 3
   }
 }

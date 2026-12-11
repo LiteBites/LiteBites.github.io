@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Two memory stores, one answer</title>
+  <desc id="desc">A conversation turn feeds an original-dialogue store and a separate fact-unit store. New fact units are searched against and linked to historical units, which may be updated. At question time, relevant schema units, their linked neighbors, and original utterances are brought together for an answering model. This is an original schematic, not a measured performance diagram.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#26655b"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8f7f1"/>
+  <path d="M54 104H1146" stroke="#bcbdb6" stroke-width="2"/>
+  <text x="54" y="54" fill="#20302d" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">TWO STORES, ONE ANSWER</text>
+  <text x="54" y="84" fill="#465650" font-family="Arial, Helvetica, sans-serif" font-size="16">A factual index is useful only while its original dialogue remains available.</text>
+  <g fill="none" stroke="#26655b" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M228 208H330"/>
+    <path d="M228 236V404H330"/>
+    <path d="M652 208H737"/>
+    <path d="M652 440H715V322H737"/>
+    <path d="M1000 314H1080V572H975"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="54" y="162" width="174" height="115" rx="4" fill="#20302d"/>
+    <text x="76" y="195" fill="#f8f7f1" font-size="19" font-weight="700">NEW TURN</text>
+    <text x="76" y="224" fill="#e5efe8" font-size="15">utterance + time</text>
+    <text x="76" y="249" fill="#e5efe8" font-size="15">preceding context</text>
+
+    <text x="330" y="141" fill="#586760" font-size="16" font-weight="700" letter-spacing="1">KEEP THE SOURCE</text>
+    <rect x="330" y="162" width="322" height="115" rx="4" fill="#e2ebe5" stroke="#6e9280" stroke-width="2"/>
+    <text x="352" y="195" fill="#20302d" font-size="19" font-weight="700">UTTERANCE STORE</text>
+    <text x="352" y="222" fill="#354a40" font-size="15">dialogue, timestamp, summary</text>
+    <text x="352" y="248" fill="#354a40" font-size="15">keywords + topic tags</text>
+
+    <text x="330" y="371" fill="#586760" font-size="16" font-weight="700" letter-spacing="1">BUILD THE FACT INDEX</text>
+    <rect x="330" y="390" width="322" height="109" rx="4" fill="#e5e8f3" stroke="#747f9c" stroke-width="2"/>
+    <text x="352" y="423" fill="#20302d" font-size="19" font-weight="700">SCHEMA-UNIT STORE</text>
+    <text x="352" y="450" fill="#354a40" font-size="15">one proposition + key terms</text>
+    <text x="352" y="476" fill="#354a40" font-size="15">timestamp + source tags</text>
+
+    <rect x="737" y="162" width="263" height="177" rx="4" fill="#fff" stroke="#3f756b" stroke-width="2"/>
+    <text x="759" y="195" fill="#20302d" font-size="19" font-weight="700">QUERY-TIME READ</text>
+    <path d="M759 207H978" stroke="#cbd8d1" stroke-width="2"/>
+    <text x="759" y="234" fill="#354a40" font-size="15">relevant fact units</text>
+    <text x="759" y="263" fill="#354a40" font-size="15">+ linked neighbors</text>
+    <text x="759" y="292" fill="#354a40" font-size="15">+ original utterances</text>
+    <text x="759" y="319" fill="#586760" font-size="13">three retrieval sources</text>
+
+    <rect x="737" y="541" width="238" height="107" rx="4" fill="#20302d"/>
+    <text x="759" y="575" fill="#f8f7f1" font-size="19" font-weight="700">ANSWER MODEL</text>
+    <text x="759" y="604" fill="#e5efe8" font-size="15">writes a response from</text>
+    <text x="759" y="628" fill="#e5efe8" font-size="15">retrieved context</text>
+
+    <text x="54" y="326" fill="#566761" font-size="15">Stored separately</text>
+    <text x="54" y="349" fill="#566761" font-size="15">through time</text>
+    <text x="330" y="543" fill="#354a40" font-size="15" font-weight="700">New facts meet older facts:</text>
+    <text x="330" y="566" fill="#354a40" font-size="15">hybrid search → LLM link check →</text>
+    <text x="330" y="589" fill="#354a40" font-size="15">batched refinement of both</text>
+    <text x="54" y="665" fill="#586760" font-size="13">LiteBites synthesis • schematic information flow, not measured scale • Source: Schema-Mem §3, arXiv:2612.03541v1</text>
+  </g>
+</svg>
