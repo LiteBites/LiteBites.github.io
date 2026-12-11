@@ -149,6 +149,29 @@
       "sourcePath": "_articles/apple-os-27-family.md"
     },
     {
+      "id": "article:claude-duet",
+      "slug": "claude-duet",
+      "type": "article",
+      "title": "Claude Duet Leaves Preview: A Proactive Agent With an Approval Boundary",
+      "shortTitle": "Claude Duet Leaves Preview",
+      "url": "/articles/claude-duet/",
+      "summary": "Claude Duet is out of research preview, combining background work across connected apps with task visibility, user approvals, and limits worth checking before adoption.",
+      "date": "2026-12-11",
+      "meta": "Anthropic / 3 min read",
+      "topics": [
+        "AI Agents",
+        "Agent Safety",
+        "Business Tools"
+      ],
+      "topicWeights": {
+        "AI Agents": 3,
+        "Agent Safety": 3,
+        "Business Tools": 3
+      },
+      "sourceHash": "03e7dcc51003bd45ba32d81be923162fb84af744da34b5e8a917192af78b5926",
+      "sourcePath": "_articles/claude-duet.md"
+    },
+    {
       "id": "article:claude-opus-5-5",
       "slug": "claude-opus-5-5",
       "type": "article",
@@ -1753,6 +1776,18 @@
   ],
   "edges": [
     {
+      "id": "article:agent-desktop-refusal-boundary|article:claude-duet",
+      "source": "article:agent-desktop-refusal-boundary",
+      "target": "article:claude-duet",
+      "relation": "shared-topic",
+      "label": "Agent Safety",
+      "topics": [
+        "Agent Safety"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:agent-desktop-refusal-boundary|article:gpt-6-1-sol-vs-astra",
       "source": "article:agent-desktop-refusal-boundary",
       "target": "article:gpt-6-1-sol-vs-astra",
@@ -1768,18 +1803,6 @@
       "id": "article:agent-desktop-refusal-boundary|article:gpt-6-1-terra-family-evidence",
       "source": "article:agent-desktop-refusal-boundary",
       "target": "article:gpt-6-1-terra-family-evidence",
-      "relation": "shared-topic",
-      "label": "Computer Use",
-      "topics": [
-        "Computer Use"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:agent-desktop-refusal-boundary|article:gpt-6-astra",
-      "source": "article:agent-desktop-refusal-boundary",
-      "target": "article:gpt-6-astra",
       "relation": "shared-topic",
       "label": "Computer Use",
       "topics": [
@@ -1881,6 +1904,80 @@
       "label": "Apple Silicon",
       "topics": [
         "Apple Silicon"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:claude-opus-5-5",
+      "source": "article:claude-duet",
+      "target": "article:claude-opus-5-5",
+      "relation": "shared-topic",
+      "label": "AI Agents",
+      "topics": [
+        "AI Agents"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:hancom-nomadian-ai-workforce",
+      "source": "article:claude-duet",
+      "target": "article:hancom-nomadian-ai-workforce",
+      "relation": "shared-topic",
+      "label": "AI Agents · Business Tools",
+      "topics": [
+        "AI Agents",
+        "Business Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:meta-muse-agent-trust",
+      "source": "article:claude-duet",
+      "target": "article:meta-muse-agent-trust",
+      "relation": "shared-topic",
+      "label": "AI Agents",
+      "topics": [
+        "AI Agents"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:nemotron-3-5-retriever-evidence-pipeline",
+      "source": "article:claude-duet",
+      "target": "article:nemotron-3-5-retriever-evidence-pipeline",
+      "relation": "shared-topic",
+      "label": "AI Agents",
+      "topics": [
+        "AI Agents"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:openai-dots-delegated-work",
+      "source": "article:claude-duet",
+      "target": "article:openai-dots-delegated-work",
+      "relation": "shared-topic",
+      "label": "AI Agents · Agent Safety",
+      "topics": [
+        "AI Agents",
+        "Agent Safety"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:wabi-shared-ai-assistant-mini-apps",
+      "source": "article:claude-duet",
+      "target": "article:wabi-shared-ai-assistant-mini-apps",
+      "relation": "shared-topic",
+      "label": "AI Agents",
+      "topics": [
+        "AI Agents"
       ],
       "weight": 3,
       "provenance": "metadata"
@@ -2527,18 +2624,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:graph-engineering|article:meta-muse-agent-trust",
-      "source": "article:graph-engineering",
-      "target": "article:meta-muse-agent-trust",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:graph-engineering|article:muse-wonder-models-for-agents",
       "source": "article:graph-engineering",
       "target": "article:muse-wonder-models-for-agents",
@@ -2549,18 +2634,6 @@
         "Developer Tools"
       ],
       "weight": 6,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:graph-engineering|article:nemotron-3-5-retriever-evidence-pipeline",
-      "source": "article:graph-engineering",
-      "target": "article:nemotron-3-5-retriever-evidence-pipeline",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -2617,30 +2690,6 @@
       "id": "article:hancom-nomadian-ai-workforce|article:meta-muse-agent-trust",
       "source": "article:hancom-nomadian-ai-workforce",
       "target": "article:meta-muse-agent-trust",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:hancom-nomadian-ai-workforce|article:muse-wonder-models-for-agents",
-      "source": "article:hancom-nomadian-ai-workforce",
-      "target": "article:muse-wonder-models-for-agents",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:hancom-nomadian-ai-workforce|article:openai-dots-delegated-work",
-      "source": "article:hancom-nomadian-ai-workforce",
-      "target": "article:openai-dots-delegated-work",
       "relation": "shared-topic",
       "label": "AI Agents",
       "topics": [
@@ -2826,18 +2875,6 @@
         "Document Parsing"
       ],
       "weight": 4,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:meta-muse-agent-trust|article:wabi-shared-ai-assistant-mini-apps",
-      "source": "article:meta-muse-agent-trust",
-      "target": "article:wabi-shared-ai-assistant-mini-apps",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -3838,9 +3875,9 @@
     }
   ],
   "stats": {
-    "nodes": 70,
-    "edges": 164,
-    "articles": 42,
+    "nodes": 71,
+    "edges": 165,
+    "articles": 43,
     "papers": 25,
     "datasets": 3
   }
