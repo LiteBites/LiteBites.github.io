@@ -914,6 +914,29 @@
       "sourcePath": "_articles/terminal-mac-guest-control-boundary.md"
     },
     {
+      "id": "article:zaya-diffusion-and-vision",
+      "slug": "zaya-diffusion-and-vision",
+      "type": "article",
+      "title": "Two ZAYA Paths: Diffusion for Faster Text, Vision for Understanding Images",
+      "shortTitle": "ZAYA: Diffusion and Vision",
+      "url": "/articles/zaya-diffusion-and-vision/",
+      "summary": "Zyphra's new ZAYA1.5-8B-Diffusion accelerates text decoding, while the earlier ZAYA1-VL-8B adds image understanding; their similar names conceal different jobs and evidence.",
+      "date": "2026-12-11",
+      "meta": "Zyphra / 3 min read",
+      "topics": [
+        "AI Models",
+        "Efficient Inference",
+        "Multimodal AI"
+      ],
+      "topicWeights": {
+        "AI Models": 3,
+        "Efficient Inference": 3,
+        "Multimodal AI": 3
+      },
+      "sourceHash": "43f78a91550b61568fab31630353b2381753976d6919b7d3240b2c6e204e766f",
+      "sourcePath": "_articles/zaya-diffusion-and-vision.md"
+    },
+    {
       "id": "article:unlimited-ocr-2-long-document-memory",
       "slug": "unlimited-ocr-2-long-document-memory",
       "type": "article",
@@ -3268,6 +3291,20 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:qwen4-35b-a3b|article:zaya-diffusion-and-vision",
+      "source": "article:qwen4-35b-a3b",
+      "target": "article:zaya-diffusion-and-vision",
+      "relation": "shared-topic",
+      "label": "AI Models · Efficient Inference · Multimodal AI",
+      "topics": [
+        "AI Models",
+        "Efficient Inference",
+        "Multimodal AI"
+      ],
+      "weight": 9,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:qwen4-35b-a3b|paper:moeclip",
       "source": "article:qwen4-35b-a3b",
       "target": "paper:moeclip",
@@ -3328,6 +3365,19 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:sarvam-105b-1711|article:zaya-diffusion-and-vision",
+      "source": "article:sarvam-105b-1711",
+      "target": "article:zaya-diffusion-and-vision",
+      "relation": "shared-topic",
+      "label": "AI Models · Efficient Inference",
+      "topics": [
+        "AI Models",
+        "Efficient Inference"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:sarvam-105b-1711|paper:moeclip",
       "source": "article:sarvam-105b-1711",
       "target": "paper:moeclip",
@@ -3343,18 +3393,6 @@
       "id": "article:sarvam-105b-1711|paper:ocria-nano-1",
       "source": "article:sarvam-105b-1711",
       "target": "paper:ocria-nano-1",
-      "relation": "shared-topic",
-      "label": "Efficient Inference",
-      "topics": [
-        "Efficient Inference"
-      ],
-      "weight": 4,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:sarvam-105b-1711|paper:slm-agents",
-      "source": "article:sarvam-105b-1711",
-      "target": "paper:slm-agents",
       "relation": "shared-topic",
       "label": "Efficient Inference",
       "topics": [
@@ -3446,6 +3484,30 @@
       "label": "Small Language Models",
       "topics": [
         "Small Language Models"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:zaya-diffusion-and-vision|paper:ocria-nano-1",
+      "source": "article:zaya-diffusion-and-vision",
+      "target": "paper:ocria-nano-1",
+      "relation": "shared-topic",
+      "label": "Efficient Inference",
+      "topics": [
+        "Efficient Inference"
+      ],
+      "weight": 4,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:zaya-diffusion-and-vision|paper:slm-agents",
+      "source": "article:zaya-diffusion-and-vision",
+      "target": "paper:slm-agents",
+      "relation": "shared-topic",
+      "label": "Efficient Inference",
+      "topics": [
+        "Efficient Inference"
       ],
       "weight": 4,
       "provenance": "metadata"
@@ -3875,9 +3937,9 @@
     }
   ],
   "stats": {
-    "nodes": 71,
-    "edges": 165,
-    "articles": 43,
+    "nodes": 72,
+    "edges": 168,
+    "articles": 44,
     "papers": 25,
     "datasets": 3
   }

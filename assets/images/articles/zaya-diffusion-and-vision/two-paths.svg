@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="850" viewBox="0 0 1600 850" role="img" aria-labelledby="title desc">
+  <title id="title">Two ZAYA paths: vision input and diffusion-assisted text decoding</title>
+  <desc id="desc">Two separate horizontal lanes contrast the May ZAYA1-VL-8B vision-language model, which uses bidirectional attention among image input tokens and then generates text causally, with the December ZAYA1.5-8B-Diffusion text model, which drafts masked tokens and autoregressively verifies them with the same weights. The diagram does not compare benchmark results or imply direct weight conversion between models.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M 0 1 L 11 6 L 0 11 Z" fill="#3e4642"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="850" fill="#f8f7f1"/>
+  <rect x="48" y="48" width="10" height="46" fill="#48a86d"/>
+  <text x="78" y="80" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#17231e">One family, two different places for noncausal attention</text>
+  <text x="78" y="116" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#59645c">Schematic mechanisms · not a speed or quality comparison</text>
+
+  <rect x="48" y="154" width="1504" height="274" rx="18" fill="#ecf4ed" stroke="#bed9c6" stroke-width="2"/>
+  <text x="78" y="197" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#185b3b">MAY 2026  /  ZAYA1-VL-8B</text>
+  <text x="1142" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#355f47">IMAGE UNDERSTANDING</text>
+  <path d="M 483 312 H 605 M 994 312 H 1115" fill="none" stroke="#3e4642" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="78" y="229" width="405" height="163" rx="10" fill="#ffffff" stroke="#bdd4c2" stroke-width="2"/>
+  <rect x="605" y="229" width="389" height="163" rx="10" fill="#ffffff" stroke="#bdd4c2" stroke-width="2"/>
+  <rect x="1115" y="229" width="405" height="163" rx="10" fill="#ffffff" stroke="#bdd4c2" stroke-width="2"/>
+  <text x="104" y="271" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">INPUT</text>
+  <text x="104" y="310" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#17231e">Image + question</text>
+  <text x="104" y="348" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">Document, chart, screen…</text>
+  <text x="631" y="271" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">IMAGE-TOKEN PATH</text>
+  <text x="631" y="308" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#17231e">Bidirectional attention</text>
+  <text x="631" y="342" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">Vision-specific LoRA</text>
+  <text x="1141" y="271" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">OUTPUT</text>
+  <text x="1141" y="310" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#17231e">Text answer</text>
+  <text x="1141" y="348" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">Generated causally</text>
+
+  <rect x="48" y="446" width="1504" height="274" rx="18" fill="#f3efe9" stroke="#dbcdbb" stroke-width="2"/>
+  <text x="78" y="489" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#895b28">DECEMBER 2026  /  ZAYA1.5-8B-DIFFUSION</text>
+  <text x="1262" y="489" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#825a34">TEXT DECODING</text>
+  <path d="M 483 604 H 605 M 994 604 H 1115" fill="none" stroke="#3e4642" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="78" y="521" width="405" height="163" rx="10" fill="#ffffff" stroke="#ddccba" stroke-width="2"/>
+  <rect x="605" y="521" width="389" height="163" rx="10" fill="#ffffff" stroke="#ddccba" stroke-width="2"/>
+  <rect x="1115" y="521" width="405" height="163" rx="10" fill="#ffffff" stroke="#ddccba" stroke-width="2"/>
+  <text x="104" y="563" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">INPUT</text>
+  <text x="104" y="602" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#17231e">Text prompt</text>
+  <text x="104" y="640" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">+ current token draft</text>
+  <text x="631" y="563" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">SAME MODEL WEIGHTS</text>
+  <text x="631" y="600" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#17231e">Masked canvas drafts next</text>
+  <text x="631" y="634" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">Current draft verified causally</text>
+  <text x="1141" y="563" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17231e">OUTPUT</text>
+  <text x="1141" y="602" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#17231e">Committed text</text>
+  <text x="1141" y="640" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#59645c">Accepted prefix only</text>
+
+  <path d="M 48 759 H 1552" stroke="#cdd2c9" stroke-width="2"/>
+  <text x="78" y="798" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#526057">LiteBites synthesis · bidirectional image inputs ≠ masked text drafts</text>
+  <text x="1175" y="798" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#526057">SOURCE-GROUNDED SCHEMATIC</text>
+</svg>
