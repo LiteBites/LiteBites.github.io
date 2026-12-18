@@ -501,6 +501,22 @@
       ]
     },
     {
+      "id": "article:pirateface-model-torrents",
+      "slug": "pirateface-model-torrents",
+      "type": "article",
+      "title": "Pirate Face Adds a Torrent Route to Hugging Face Model Downloads",
+      "shortTitle": "Pirate Face model torrents",
+      "url": "/articles/pirateface-model-torrents/",
+      "summary": "Pirate Face routes eligible Hugging Face model downloads through BitTorrent, but its automatic hook and peer-to-peer traffic change the trust and network boundaries of a familiar workflow.",
+      "date": "2026-12-19",
+      "meta": "Pirate Face CLI v0.3.6 release / 3 min read",
+      "topics": [
+        "AI Infrastructure",
+        "Developer Tools",
+        "Open Source"
+      ]
+    },
+    {
       "id": "article:ponytail-caveman-agent-efficiency",
       "slug": "ponytail-caveman-agent-efficiency",
       "type": "article",
@@ -1638,9 +1654,9 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:claude-opus-5-5|article:ponytail-caveman-agent-efficiency",
+      "id": "article:claude-opus-5-5|article:pirateface-model-torrents",
       "source": "article:claude-opus-5-5",
-      "target": "article:ponytail-caveman-agent-efficiency",
+      "target": "article:pirateface-model-torrents",
       "relation": "shared-topic",
       "label": "Developer Tools",
       "topics": [
@@ -1772,6 +1788,18 @@
         "Developer Tools"
       ],
       "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:gemini-4-argon|article:pirateface-model-torrents",
+      "source": "article:gemini-4-argon",
+      "target": "article:pirateface-model-torrents",
+      "relation": "shared-topic",
+      "label": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -1925,6 +1953,18 @@
         "Developer Tools"
       ],
       "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:gpt-6-1-sol-vs-astra|article:pirateface-model-torrents",
+      "source": "article:gpt-6-1-sol-vs-astra",
+      "target": "article:pirateface-model-torrents",
+      "relation": "shared-topic",
+      "label": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -2556,6 +2596,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:nvidia-hugging-face-acquisition|article:pirateface-model-torrents",
+      "source": "article:nvidia-hugging-face-acquisition",
+      "target": "article:pirateface-model-torrents",
+      "relation": "shared-topic",
+      "label": "AI Infrastructure",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:nvidia-hugging-face-acquisition|article:qwen3-8-max",
       "source": "article:nvidia-hugging-face-acquisition",
       "target": "article:qwen3-8-max",
@@ -2571,18 +2623,6 @@
       "id": "article:nvidia-hugging-face-acquisition|article:qwen4-35b-a3b",
       "source": "article:nvidia-hugging-face-acquisition",
       "target": "article:qwen4-35b-a3b",
-      "relation": "shared-topic",
-      "label": "Open Models",
-      "topics": [
-        "Open Models"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:nvidia-hugging-face-acquisition|article:raon-1-mini-hybrid-moe-evidence",
-      "source": "article:nvidia-hugging-face-acquisition",
-      "target": "article:raon-1-mini-hybrid-moe-evidence",
       "relation": "shared-topic",
       "label": "Open Models",
       "topics": [
@@ -2626,6 +2666,19 @@
       "topics": [
         "AI Coding Agents",
         "Developer Tools"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:pirateface-model-torrents|article:ponytail-caveman-agent-efficiency",
+      "source": "article:pirateface-model-torrents",
+      "target": "article:ponytail-caveman-agent-efficiency",
+      "relation": "shared-topic",
+      "label": "Developer Tools · Open Source",
+      "topics": [
+        "Developer Tools",
+        "Open Source"
       ],
       "weight": 6,
       "provenance": "metadata"
@@ -3444,9 +3497,9 @@
     }
   ],
   "stats": {
-    "nodes": 73,
-    "edges": 173,
-    "articles": 44,
+    "nodes": 74,
+    "edges": 176,
+    "articles": 45,
     "papers": 26,
     "datasets": 3
   }
