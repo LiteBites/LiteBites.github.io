@@ -152,6 +152,23 @@
       ]
     },
     {
+      "id": "article:deskdive-desktop-control-boundaries",
+      "slug": "deskdive-desktop-control-boundaries",
+      "type": "article",
+      "title": "DeskDive Puts Desktop-Agent Control in a Small Rust Binary—With Platform Limits",
+      "shortTitle": "DeskDive's Control Boundaries",
+      "url": "/articles/deskdive-desktop-control-boundaries/",
+      "summary": "DeskDive's v0.4.1 release adds local recording to a cross-platform desktop-agent tool, but provider choice, MCP screen access, and native Wayland limits define its real control boundary.",
+      "date": "2026-12-20",
+      "meta": "DeskDive maintainers / 4 min read",
+      "topics": [
+        "AI Agent Tooling",
+        "Agent Safety",
+        "Computer Use",
+        "Local AI"
+      ]
+    },
+    {
       "id": "article:dessa-speech-only-full-duplex-voice-model",
       "slug": "dessa-speech-only-full-duplex-voice-model",
       "type": "article",
@@ -1305,21 +1322,23 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:agent-desktop-refusal-boundary|article:gpt-6-1-sol-vs-astra",
+      "id": "article:agent-desktop-refusal-boundary|article:deskdive-desktop-control-boundaries",
       "source": "article:agent-desktop-refusal-boundary",
-      "target": "article:gpt-6-1-sol-vs-astra",
+      "target": "article:deskdive-desktop-control-boundaries",
       "relation": "shared-topic",
-      "label": "Computer Use",
+      "label": "AI Agent Tooling · Agent Safety · Computer Use",
       "topics": [
+        "AI Agent Tooling",
+        "Agent Safety",
         "Computer Use"
       ],
-      "weight": 3,
+      "weight": 9,
       "provenance": "metadata"
     },
     {
-      "id": "article:agent-desktop-refusal-boundary|article:gpt-6-1-terra-family-evidence",
+      "id": "article:agent-desktop-refusal-boundary|article:gpt-6-1-sol-vs-astra",
       "source": "article:agent-desktop-refusal-boundary",
-      "target": "article:gpt-6-1-terra-family-evidence",
+      "target": "article:gpt-6-1-sol-vs-astra",
       "relation": "shared-topic",
       "label": "Computer Use",
       "topics": [
@@ -1363,6 +1382,18 @@
         "Computer Use"
       ],
       "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:apple-mac-desktops-local-ai|article:deskdive-desktop-control-boundaries",
+      "source": "article:apple-mac-desktops-local-ai",
+      "target": "article:deskdive-desktop-control-boundaries",
+      "relation": "shared-topic",
+      "label": "Local AI",
+      "topics": [
+        "Local AI"
+      ],
+      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -1445,6 +1476,18 @@
       "label": "AI Agents",
       "topics": [
         "AI Agents"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-duet|article:deskdive-desktop-control-boundaries",
+      "source": "article:claude-duet",
+      "target": "article:deskdive-desktop-control-boundaries",
+      "relation": "shared-topic",
+      "label": "Agent Safety",
+      "topics": [
+        "Agent Safety"
       ],
       "weight": 3,
       "provenance": "metadata"
@@ -1866,6 +1909,31 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:deskdive-desktop-control-boundaries|article:openai-dots-delegated-work",
+      "source": "article:deskdive-desktop-control-boundaries",
+      "target": "article:openai-dots-delegated-work",
+      "relation": "shared-topic",
+      "label": "Agent Safety",
+      "topics": [
+        "Agent Safety"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:deskdive-desktop-control-boundaries|article:terminal-mac-guest-control-boundary",
+      "source": "article:deskdive-desktop-control-boundaries",
+      "target": "article:terminal-mac-guest-control-boundary",
+      "relation": "shared-topic",
+      "label": "AI Agent Tooling · Computer Use",
+      "topics": [
+        "AI Agent Tooling",
+        "Computer Use"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:gemini-4-argon|article:gpt-6-1-sol-vs-astra",
       "source": "article:gemini-4-argon",
       "target": "article:gpt-6-1-sol-vs-astra",
@@ -2183,18 +2251,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:gpt-6-1-terra-family-evidence|article:terminal-mac-guest-control-boundary",
-      "source": "article:gpt-6-1-terra-family-evidence",
-      "target": "article:terminal-mac-guest-control-boundary",
-      "relation": "shared-topic",
-      "label": "Computer Use",
-      "topics": [
-        "Computer Use"
-      ],
-      "weight": 3,
-      "provenance": "metadata"
-    },
-    {
       "id": "article:gpt-6-astra|article:meta-muse-agent-trust",
       "source": "article:gpt-6-astra",
       "target": "article:meta-muse-agent-trust",
@@ -2293,18 +2349,6 @@
         "Developer Tools"
       ],
       "weight": 6,
-      "provenance": "metadata"
-    },
-    {
-      "id": "article:graph-engineering|article:openai-dots-delegated-work",
-      "source": "article:graph-engineering",
-      "target": "article:openai-dots-delegated-work",
-      "relation": "shared-topic",
-      "label": "AI Agents",
-      "topics": [
-        "AI Agents"
-      ],
-      "weight": 3,
       "provenance": "metadata"
     },
     {
@@ -3626,9 +3670,9 @@
     }
   ],
   "stats": {
-    "nodes": 76,
-    "edges": 183,
-    "articles": 47,
+    "nodes": 77,
+    "edges": 185,
+    "articles": 48,
     "papers": 26,
     "datasets": 3
   }
