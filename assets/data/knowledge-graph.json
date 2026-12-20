@@ -358,6 +358,23 @@
       ]
     },
     {
+      "id": "article:muse-glimmer-1-5-local-agents",
+      "slug": "muse-glimmer-1-5-local-agents",
+      "type": "article",
+      "title": "Muse Glimmer 1.5 Puts a Stronger Agent Model on Local Hardware",
+      "shortTitle": "Muse Glimmer 1.5",
+      "url": "/articles/muse-glimmer-1-5-local-agents/",
+      "summary": "Meta's 30B-parameter Muse Glimmer 1.5 pairs stronger reported agent results with 4-bit local checkpoints, but benchmark settings and runtime memory matter as much as the model's headline context length.",
+      "date": "2026-12-20",
+      "meta": "Meta Superintelligence Labs / 4 min read",
+      "topics": [
+        "AI Agents",
+        "AI Models",
+        "Local AI",
+        "Multimodal AI"
+      ]
+    },
+    {
       "id": "article:muse-wonder-models-for-agents",
       "slug": "muse-wonder-models-for-agents",
       "type": "article",
@@ -1368,6 +1385,18 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:apple-mac-desktops-local-ai|article:muse-glimmer-1-5-local-agents",
+      "source": "article:apple-mac-desktops-local-ai",
+      "target": "article:muse-glimmer-1-5-local-agents",
+      "relation": "shared-topic",
+      "label": "Local AI",
+      "topics": [
+        "Local AI"
+      ],
+      "weight": 3,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:apple-mac-desktops-local-ai|article:raon-1-mini-hybrid-moe-evidence",
       "source": "article:apple-mac-desktops-local-ai",
       "target": "article:raon-1-mini-hybrid-moe-evidence",
@@ -1588,6 +1617,19 @@
         "AI Agents"
       ],
       "weight": 3,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:claude-opus-5-5|article:muse-glimmer-1-5-local-agents",
+      "source": "article:claude-opus-5-5",
+      "target": "article:muse-glimmer-1-5-local-agents",
+      "relation": "shared-topic",
+      "label": "AI Agents · AI Models",
+      "topics": [
+        "AI Agents",
+        "AI Models"
+      ],
+      "weight": 6,
       "provenance": "metadata"
     },
     {
@@ -2485,6 +2527,32 @@
       "provenance": "metadata"
     },
     {
+      "id": "article:muse-glimmer-1-5-local-agents|article:qwen4-35b-a3b",
+      "source": "article:muse-glimmer-1-5-local-agents",
+      "target": "article:qwen4-35b-a3b",
+      "relation": "shared-topic",
+      "label": "AI Models · Multimodal AI",
+      "topics": [
+        "AI Models",
+        "Multimodal AI"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
+      "id": "article:muse-glimmer-1-5-local-agents|article:zaya-diffusion-and-vision",
+      "source": "article:muse-glimmer-1-5-local-agents",
+      "target": "article:zaya-diffusion-and-vision",
+      "relation": "shared-topic",
+      "label": "AI Models · Multimodal AI",
+      "topics": [
+        "AI Models",
+        "Multimodal AI"
+      ],
+      "weight": 6,
+      "provenance": "metadata"
+    },
+    {
       "id": "article:muse-wonder-models-for-agents|paper:dora-weight-decomposed-low-rank-adaptation",
       "source": "article:muse-wonder-models-for-agents",
       "target": "paper:dora-weight-decomposed-low-rank-adaptation",
@@ -2998,18 +3066,6 @@
       "provenance": "metadata"
     },
     {
-      "id": "article:zaya-diffusion-and-vision|paper:slm-agents",
-      "source": "article:zaya-diffusion-and-vision",
-      "target": "paper:slm-agents",
-      "relation": "shared-topic",
-      "label": "Efficient Inference",
-      "topics": [
-        "Efficient Inference"
-      ],
-      "weight": 4,
-      "provenance": "metadata"
-    },
-    {
       "id": "dataset:kolektor-sdd2|dataset:mvtec-ad",
       "source": "dataset:kolektor-sdd2",
       "target": "dataset:mvtec-ad",
@@ -3497,9 +3553,9 @@
     }
   ],
   "stats": {
-    "nodes": 74,
-    "edges": 176,
-    "articles": 45,
+    "nodes": 75,
+    "edges": 179,
+    "articles": 46,
     "papers": 26,
     "datasets": 3
   }
